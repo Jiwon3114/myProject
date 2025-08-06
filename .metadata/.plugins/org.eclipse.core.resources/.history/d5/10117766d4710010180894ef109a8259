@@ -1,0 +1,18 @@
+package com.board.menus.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Param;
+
+import com.board.menus.domain.MenuDTO;
+
+@Mapper
+public interface menuMapper {
+void insertMenu( MenuDTO menuDTO );
+	/*
+	void insertMenu(
+			@Param("menu_id") String menu_id,
+			@Param("menu_name") String menu_name,
+			@Param("menu_seq") int menu_seq);
+			
+	*/
+}

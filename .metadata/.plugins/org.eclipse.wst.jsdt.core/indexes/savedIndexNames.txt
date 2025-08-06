@@ -1,0 +1,10 @@
+INDEX VERSION 1.4+D:\dev\ws\springboot\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+248972233.index
+2379377894.index
+3874379659.index
+3732940378.index
+2856218777.index
+2359348971.index
+500477839.index
+1027785789.index
+2788638800.index

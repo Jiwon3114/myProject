@@ -1,0 +1,60 @@
+package com.board.menus.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.board.menus.domain.MenuDTO;
+import com.board.menus.mapper.MenuMapper;
+
+@Controller
+public class MenuController {
+	
+	@Autowired
+	private  MenuMapper   menuMapper;
+	
+	@RequestMapping("/Menus/List")
+	public  String  list( Model model ) {
+		
+		List<MenuDTO>  menuList   = menuMapper.getMenuList();
+		System.out.println( menuList );
+		
+		//                 key(jstl)   value
+		model.addAttribute("menuList", menuList);   
+		
+		return "menus/list";
+		// src/main/webapp/WEB-INF/views/menus/list.jsp  
+	}
+	
+	@RequestMapping("/Menus/WriteForm")
+	public  String  writeForm() {
+		return "menus/write";
+	}
+	
+	@RequestMapping("/Menus/Write")
+	public  String  write( MenuDTO menuDTO, Model model ) {
+		
+		menuMapper.insertMenu( menuDTO );
+		/*
+		List<MenuDTO> menulist = menuMapper.getMenuList();
+		model.addAttribute("menuList", menulist);
+		return "menus/list"; // rd.forword(request, response)
+		*/
+		return   "redirect:/Menus/List"; //response.sendRedirect()
+	}
+//Menus/Delete?menu_id=${menu.menu_id}
+	@RequestMapping("/Menus/Delete")
+	public String delete(MenuDTO menuDTO) {
+		
+		System.out.println(menuDTO);
+		
+		return "";
+	}
+}
+
+
+
+

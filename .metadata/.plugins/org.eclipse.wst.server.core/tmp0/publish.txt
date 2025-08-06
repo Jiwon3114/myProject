@@ -1,0 +1,4 @@
+#Tomcat publish data
+#Wed Aug 06 17:33:35 KST 2025
+org.eclipse.jst.j2ee.server\:/binary\:C\:\\Users\\GGG\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-web\\6.0.17\\3b66acdf26e0080cd1858b596884dcce062db9d6\\spring-web-6.0.17.jar=WEB-INF/lib/spring-web-6.0.17.jar
+org.eclipse.jst.j2ee.server\:/binary\:C\:\\Users\\GGG\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.tomcat.embed\\tomcat-embed-jasper\\10.1.19\\78fd69061e484d1056f202d77c3833767c797dbb\\tomcat-embed-jasper-10.1.19.jar=WEB-INF/lib/tomcat-embed-jasper-10.1.19.jar

@@ -1,0 +1,13 @@
+package com.board.menus.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+
+import com.board.menus.domain.MenuDTO;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface MenuMapper {
+
+	void insertMenu(MenuDTO menuDTO);
+
+}

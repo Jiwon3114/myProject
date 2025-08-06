@@ -1,0 +1,18 @@
+package com.example.loose;
+@Component
+public class CoffeeMaker {
+	
+	@Autowired // type으로 체크(1개만 가능)
+	private  CoffeeMachine  coffeeMachine;
+	/*
+	public  void setCoffeeMachine( CoffeeMachine coffeeMachine ) {
+		this.coffeeMachine  =  coffeeMachine;
+	} // @Autowired로 대체
+	*/
+	
+	@PostConstruct
+	public void makeCoffee() {
+		System.out.println( coffeeMachine.brew() );
+	}
+	
+}

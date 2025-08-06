@@ -1,0 +1,34 @@
+package com.board.menus.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import jakarta.servlet.http.HttpServletRequest;
+
+@Controller
+public class MenuController {
+
+	@RequestMapping("/Menus/List") 
+	public String list() {
+		return "menus/list"; //  /WEB-INF/views/menus/list.jsp
+	}
+		@RequestMapping("/Menus/WriteForm")
+		public String writeForm() {
+			return "/menus/write"; //  /WEB-INF/views/menus/write.jsp
+		}
+		
+		@RequestMapping("/Menus/Write")
+		public String write(HttpServletRequest request) {
+			//메뉴 등록
+			String menu_id = request.getParameter("menu_id");
+			
+			System.out.println(menu_id);
+			
+			//목록보기로 이동
+			return "/menus/list";
+		
+	}
+
+}
+
+

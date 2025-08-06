@@ -1,0 +1,10 @@
+package com.board.menus.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface menuMapper {
+
+	void insertMenu(String menu_id, String menu_name, int menu_seq);
+	
+}

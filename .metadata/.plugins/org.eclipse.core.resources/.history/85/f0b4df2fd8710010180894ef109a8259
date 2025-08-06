@@ -1,0 +1,37 @@
+package com.board.menus.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.board.menus.domain.MenuDTO;
+import com.board.menus.mapper.MenuMapper;
+
+@Controller
+public class MenuController {
+
+	@Autowired
+	private MenuMapper menuMapper;
+	
+	@RequestMapping("/Menus/List")
+	public String list() {
+		return "menus/list";
+		
+	}
+	@RequestMapping("/Menus/WriteForm") 
+	public String writeForm() {
+		return "menus/write";
+	
+	}
+	@RequestMapping("/Menus/Write")
+	public String write(MenuDTO menuDTO) {
+		
+		menuMapper.insertMenu( menuDTO );
+		
+		return "menus/list";
+	}
+	}
+		
+		
+	
+

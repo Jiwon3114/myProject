@@ -1,0 +1,19 @@
+@charset "UTF-8";
+*{
+	box-sizing: border-box;
+	padding:0; margin:0;
+}
+
+a { text-decotation: none; color: black;}
+a:hover { text-dacoration: underline; color:#004080;}
+
+table, th, td {
+	border:1px solid #c0c0c0;
+	border-collapse: collapse;
+}
+
+table {  width:100%;  }
+th,td { padding:10px; }
+main { width:80%; margin:0 auto;}
+
+h2 { margin : 20px; }

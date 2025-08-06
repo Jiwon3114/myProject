@@ -1,0 +1,26 @@
+package com.example.tight;
+
+public class CoffeeMaker {
+
+	// private EspressoMachine expressoMacachine;
+	private DripCoffeeMachine dripCoffeeMachine;
+	
+	public CoffeeMaker() {
+		//this.expressoMacachine = new EspressoMachine();
+		this.dripCoffeeMachine = DripCoffeeMachine();
+	}
+	
+	private DripCoffeeMachine DripCoffeeMachine() {
+		return null;
+	}
+
+	public void makeCoffee() {
+		//System.out.println(expressoMacachine.brew());
+		System.out.println(dripCoffeeMachine.brew());
+	}
+
+
+	}
+
+
+

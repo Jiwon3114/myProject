@@ -1,0 +1,22 @@
+package com.board.menus.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+@Controller
+public class MenuController {
+
+	@RequestMapping("/Menus/List")
+	public String list() {
+		return "menus/list";
+		
+	}
+	@RequestMapping("/Menus/WriteForm") 
+	public String writeForm() {
+		return "menus/write";
+	}
+	{
+		
+		
+	}
+}

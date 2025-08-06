@@ -1,0 +1,5 @@
+package com.board.menus.mapper2;
+
+public interface MenuMapper {
+
+}
